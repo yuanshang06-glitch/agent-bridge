@@ -1,0 +1,6 @@
+# 每行一个 ~/... 或绝对路径。用于本机的条目可写进另一个本地名单。
+~/.claude
+~/.claude.json
+~/.codex/auth.json
+~/.codex/mcp
+~/.ssh
